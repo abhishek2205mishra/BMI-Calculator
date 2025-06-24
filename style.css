@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(164, 180, 180);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+h1{
+    color: rgb(20, 34, 186);
+}
+
+#result{
+    color: red;
+}
+
+button{
+    border-radius: 6px;
+    color: rgb(8, 8, 207);
+}
